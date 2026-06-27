@@ -46,23 +46,12 @@ MCMC was run for **1,500,000 iterations** with a **150,000-sample burn-in**.
 
 The lower ω and higher α (relative to long-run S&P 500 benchmarks) reflect the turbulent 2012–2025 period, which includes COVID-19 volatility spikes. The Bayesian posteriors are wider than MLE confidence intervals, correctly reflecting residual parameter uncertainty.
 
-### Diagnostic plots
-
-Trace plots (post burn-in) confirm good chain mixing. Posterior histograms are unimodal and well-behaved for all four parameters.
-
-![MCMC Diagnostics](diagnostic.png)
-![Posterior vs MLE](stime_vere.png)
-
----
-
 ## Repository Structure
 
 ```
 .
 ├── main.m                    # Full MATLAB implementation
-├── S_P_500_Dati_Storici.csv  # S&P 500 daily closing prices (2012–2025)
-├── diagnostic.png            # Trace plots and posterior histograms
-├── stime_vere.png            # Posterior distributions with Bayes/MLE overlay
+├── S&P_500_data.csv  # S&P 500 daily closing prices (2012–2025)
 └── GARCH_MCMC.pdf            # Full project report
 ```
 
@@ -71,7 +60,7 @@ Trace plots (post burn-in) confirm good chain mixing. Posterior histograms are u
 ## How to Run
 
 1. Open MATLAB (tested on R2021b+).
-2. Place `main.m` and `S_P_500_Dati_Storici.csv` in the same folder.
+2. Place `main.m` and `S&P_500_data.csv` in the same folder.
 3. Run `main.m`.
 
 The script will:
